@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ArduinoInventory.Core/ArduinoInventory.Core.csproj" />
+  <Project Path="ArduinoInventory.Data/ArduinoInventory.Data.csproj" />
+  <Project Path="ArduinoInventory.Tests/ArduinoInventory.Tests.csproj" />
+  <Project Path="ArduinoInventory.WPF/ArduinoInventory.WPF.csproj" />
+</Solution>
